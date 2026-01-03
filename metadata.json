@@ -1,0 +1,8 @@
+{
+  "name": "Intsa cards",
+  "description": "",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
